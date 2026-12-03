@@ -61,7 +61,7 @@ Os dados **não** estão neste repositório (ver seção 6).
 - Python [versão, ex.: 3.12.x]
 - polars [versão], numpy [versão], scipy [versão], matplotlib [versão]
 - Dependências em `requirements.txt` (gerado com `pip freeze`)
-- Sistema operacional: Windows [versão]. Memória recomendada: 8 GB ou mais.
+- Sistema operacional: Windows 10. Memória recomendada: 8 GB ou mais.
 
 ## 5. Organização do repositório
 
