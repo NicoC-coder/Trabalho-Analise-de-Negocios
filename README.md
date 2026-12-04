@@ -5,8 +5,8 @@
 **Integrantes:**
 - Luana Lima
 - Nicolas Santos
-- [iuri Brito]
-- [thais bitencourt]
+- iuri Brito
+- thais bitencourt
 
 
 **Relatório (PDF):** enviado pelo Canvas
