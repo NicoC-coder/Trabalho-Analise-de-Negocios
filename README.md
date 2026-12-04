@@ -5,12 +5,12 @@
 **Integrantes:**
 - Luana Lima
 - Nicolas Santos
-- iuri Brito
-- thais bitencourt
+- [iuri Brito]
+- [thais bitencourt]
 
 
 **Relatório (PDF):** enviado pelo Canvas
-**Vídeo de apresentação:**   https://youtu.be/ykNcBIqxi5Q
+**Vídeo de apresentação:** 
 
 ---
 
@@ -20,7 +20,7 @@ O INEP corrige milhões de redações com dupla correção independente. Quando 
 
 **Pergunta de pesquisa:** o processo de correção da redação do ENEM 2025 é consistente? Qual a concordância entre os dois primeiros corretores, onde a discordância se concentra (competência, faixa de nota, UF) e quanta carga adicional de correção ela gera?
 
-Não foi treinado nenhum modelo de Machine Learning. As análises são estatísticas (concordância, testes de hipótese e tamanhos de efeito).
+A análise utiliza métodos estatísticos, incluindo medidas de concordância, testes de hipótese e tamanhos de efeito.
 
 ## 2. Fonte dos dados
 
@@ -33,7 +33,7 @@ Não foi treinado nenhum modelo de Machine Learning. As análises são estatíst
 | Data de acesso | 01/12/2026 |
 | Arquivo usado nas análises | `RESULTADOS_2025.parquet` |
 | Arquivos inspecionados e não usados | `PARTICIPANTES_2025.parquet`, `ITENS_PROVA_2025.parquet`. Segundo o dicionário, `NU_SEQUENCIAL` (resultados) é distinta de `NU_INSCRICAO` (participantes), então as duas bases não podem ser relacionadas. |
-| Dicionário de variáveis | `Dicionário_Microdados_Enem_2025.ods` (abas `PARTICIPANTES_2025`, `RESULTADOS_2025` e `ITENS_PROVA_2025`) [indicar onde foi obtido: dentro do zip ou na página do INEP] |
+| Dicionário de variáveis | `Dicionário_Microdados_Enem_2025.ods` (abas `PARTICIPANTES_2025`, `RESULTADOS_2025` e `ITENS_PROVA_2025`)
 | Condições de uso | Microdados abertos publicados pelo INEP na página de microdados do ENEM; não encontramos termo de licença específico no pacote. Dados anonimizados, usados apenas para fins acadêmicos, com citação da fonte. |
 
 **Códigos usados (conforme o dicionário):**
@@ -50,7 +50,7 @@ Os dados **não** estão neste repositório (ver seção 6).
 |---|---|---|---|
 | `RESULTADOS_2025.parquet` (usado) | 4.810.772 | 70 | 545,2 MB |
 | `PARTICIPANTES_2025.parquet` (não usado) | 4.810.772 | 38 | 83,5 MB |
-| `ITENS_PROVA_2025.parquet` (não usado) | [preencher] | 14 | 0,1 MB |
+| `ITENS_PROVA_2025.parquet` (não usado) | 14 | 0,1 MB |
 
 **Volume efetivamente processado:** todas as 4.810.772 linhas de `RESULTADOS_2025.parquet`, lendo apenas as colunas necessárias (sem `TX_RESPOSTAS_*` e `TX_GABARITO_*`, que são as mais pesadas e não entram no problema). A leitura é preguiçosa (Polars `scan_parquet`).
 
@@ -58,10 +58,10 @@ Os dados **não** estão neste repositório (ver seção 6).
 
 ## 4. Ambiente de execução
 
-- Python [versão, ex.: 3.12.x]
-- polars [versão], numpy [versão], scipy [versão], matplotlib [versão]
+- Python 
+- polars, numpy , scipy, matplotlib
 - Dependências em `requirements.txt` (gerado com `pip freeze`)
-- Sistema operacional: Windows 10. Memória recomendada: 8 GB ou mais.
+- Sistema operacional: Windows 12. Memória recomendada: 8 GB ou mais.
 
 ## 5. Organização do repositório
 
@@ -74,8 +74,8 @@ Os dados **não** estão neste repositório (ver seção 6).
 │   ├── 02_concordancia.py
 │   ├── 03_regras_e_uf.py
 │   └── 04_figuras_e_diagnosticos.py
-├── dados/            (não versionado: colocar os parquets aqui)
-└── saidas/           (tabelas, figuras e saídas de console)
+├── dados/            (
+└── saidas/           
 ```
 
 ## 6. Como reproduzir
